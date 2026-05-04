@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "7a55253efa53e758",
+        "id": "25751fea2cd0a4e1",
         "type": "tabs",
         "children": [
           {
-            "id": "287aa34b9be3528d",
+            "id": "40809f1c46f564b5",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "Emitia web.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Emitia web"
             }
           }
         ]
@@ -194,7 +194,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "287aa34b9be3528d",
+  "active": "40809f1c46f564b5",
   "lastOpenFiles": [
     "Emitia web.md"
   ]
